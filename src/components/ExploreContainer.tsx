@@ -1,12 +1,13 @@
 import './ExploreContainer.css';
+import React from "react";
 
-interface ContainerProps { }
+type ContainerProps = object
 
 const ExploreContainer: React.FC<ContainerProps> = () => {
   return (
     <div id="container">
-      <strong>Ready to create an app?</strong>
-      <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+      <strong>Premier Bank</strong>
+      <p>Login</p>
     </div>
   );
 };
