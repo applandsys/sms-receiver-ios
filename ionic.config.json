@@ -1,0 +1,7 @@
+{
+  "name": "PrimierBank",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
